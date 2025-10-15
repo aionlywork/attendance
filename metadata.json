@@ -1,0 +1,5 @@
+{
+  "name": "Charclays Attendance Tracker",
+  "description": "An application to track daily employee attendance with options for WFH, WFO, and various leave types.",
+  "requestFramePermissions": []
+}
